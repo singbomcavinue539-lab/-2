@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="一个简洁的小网页，用来记下今天的微光。" />
+    <title>微光清单</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow">A SMALL PAUSE</p>
+      <h1>今天，有什么<br /><em>值得记住？</em></h1>
+      <p id="prompt" class="prompt">不必宏大，一杯好喝的水也算。</p>
+
+      <label for="note">写下一件小事</label>
+      <textarea id="note" maxlength="120" placeholder="例如：傍晚的风很舒服。"></textarea>
+      <div class="actions">
+        <button id="save" type="button">收下这束微光</button>
+        <button id="change-prompt" class="quiet" type="button">换一句话</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <footer>给平凡日子的一点温柔注脚</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
